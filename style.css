@@ -33,6 +33,17 @@ body {
   flex: 1;
   align-items: center;
   justify-content: center;
+  font-weight: 700;
+}
+
+.map-navbar .btn-light {
+  --bs-btn-bg: limegreen;
+  --bs-btn-border-color: limegreen;
+}
+
+.map-navbar .btn-light:active {
+  background-color: lightblue;
+  border-color: lightblue;
 }
 
 .map-link {
