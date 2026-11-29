@@ -1,11 +1,275 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maat joissa olen matkustanut</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="text-center">
+    <div class="map-layout">
+      <header class="map-heading">
+        <h1>Websivuston rakentaminen</h1>
+        <p>Versio 0.3 29.11.2026</p>
+      </header>
+      <nav
+        class="navbar navbar-dark bg-success rounded-4 map-navbar"
+        aria-label="Päävalikko"
+      >
+        <a class="btn btn-light" href="index.html">Koti</a>
+        <a class="btn btn-light" href="sivu1.html"
+          >Maat joissa olen matkustanut</a
+        >
+        <a class="btn btn-light" href="sivu2.html">Maat joissa olen asunut</a>
+        <a class="btn btn-light" href="sivu3.html"
+          >Maat joihin haluaisin matkustaa joskus</a
+        >
+        <a class="btn btn-light" href="sivu4.html">Tietoa minusta</a>
+      </nav>
+
+      <!--
+Tämä on sivu, joka esittää käydyt maat maanosittain ilman erillisiä kuvatiedostoja. Sivun keskitys ja responsiivinen asettelu on toteutettu valmiilla Bootstrap 5.3 -tyylikirjastolla, kun taas maiden vektoriliput haetaan automaattisesti ilmaisesta Flag Icons -kirjastosta kaksikirjaimisten maakoodien perusteella (esim. fi-se).
+      <main class="country-content">
+        <header class="country-heading">
+          <h2>Käydyt maat maanosittain</h2>
+          <p>Yhteensä <strong>45</strong> kohdetta</p>
+        </header>
+
+        <!-- EUROOPPA -->
+        <section class="continent-section">
+          <h2 class="continent-title">
+            Eurooppa <span class="continent-badge">24</span>
+          </h2>
+          <div class="d-flex flex-wrap justify-content-center">
+            <div class="country-pill">
+              <span class="fi fi-fi country-flag"></span
+              ><span class="country-name">Suomi</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-se country-flag"></span
+              ><span class="country-name">Ruotsi</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-no country-flag"></span
+              ><span class="country-name">Norja</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-dk country-flag"></span
+              ><span class="country-name">Tanska</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-ee country-flag"></span
+              ><span class="country-name">Viro</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-lv country-flag"></span
+              ><span class="country-name">Latvia</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-lt country-flag"></span
+              ><span class="country-name">Liettua</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-pl country-flag"></span
+              ><span class="country-name">Puola</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-de country-flag"></span
+              ><span class="country-name">Saksa</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-gb country-flag"></span
+              ><span class="country-name">Britannia</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-nl country-flag"></span
+              ><span class="country-name">Hollanti</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-be country-flag"></span
+              ><span class="country-name">Belgia</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-fr country-flag"></span
+              ><span class="country-name">Ranska</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-es country-flag"></span
+              ><span class="country-name">Espanja</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-cz country-flag"></span
+              ><span class="country-name">Tšekki</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-sk country-flag"></span
+              ><span class="country-name">Slovakia</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-at country-flag"></span
+              ><span class="country-name">Itävalta</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-hu country-flag"></span
+              ><span class="country-name">Unkari</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-it country-flag"></span
+              ><span class="country-name">Italia</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-va country-flag"></span
+              ><span class="country-name">Vatikaani</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-ad country-flag"></span
+              ><span class="country-name">Andorra</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-gr country-flag"></span
+              ><span class="country-name">Kreikka</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-cy country-flag"></span
+              ><span class="country-name">Kypros</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-ru country-flag"></span
+              ><span class="country-name">Venäjä</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- AASIA -->
+        <section class="continent-section">
+          <h2 class="continent-title">
+            Aasia <span class="continent-badge">9</span>
+          </h2>
+          <div class="d-flex flex-wrap justify-content-center">
+            <div class="country-pill">
+              <span class="fi fi-tr country-flag"></span
+              ><span class="country-name">Turkki</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-qa country-flag"></span
+              ><span class="country-name">Qatar</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-cn country-flag"></span
+              ><span class="country-name">Kiina</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-hk country-flag"></span
+              ><span class="country-name">Hongkong</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-jp country-flag"></span
+              ><span class="country-name">Japani</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-vn country-flag"></span
+              ><span class="country-name">Vietnam</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-th country-flag"></span
+              ><span class="country-name">Thaimaa</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-my country-flag"></span
+              ><span class="country-name">Malesia</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-sg country-flag"></span
+              ><span class="country-name">Singapore</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- AFRIKKA -->
+        <section class="continent-section">
+          <h2 class="continent-title">
+            Afrikka <span class="continent-badge">6</span>
+          </h2>
+          <div class="d-flex flex-wrap justify-content-center">
+            <div class="country-pill">
+              <span class="fi fi-eg country-flag"></span
+              ><span class="country-name">Egypti</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-ke country-flag"></span
+              ><span class="country-name">Kenia</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-mz country-flag"></span
+              ><span class="country-name">Mosambik</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-zw country-flag"></span
+              ><span class="country-name">Zimbabwe</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-bw country-flag"></span
+              ><span class="country-name">Botswana</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-za country-flag"></span
+              ><span class="country-name">Etelä-Afrikka</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- POHJOIS- JA VÄLI-AMERIKKA -->
+        <section class="continent-section">
+          <h2 class="continent-title">
+            Pohjois- ja Väli-Amerikka <span class="continent-badge">4</span>
+          </h2>
+          <div class="d-flex flex-wrap justify-content-center">
+            <div class="country-pill">
+              <span class="fi fi-ca country-flag"></span
+              ><span class="country-name">Kanada</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-us country-flag"></span
+              ><span class="country-name">Yhdysvallat</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-mx country-flag"></span
+              ><span class="country-name">Meksiko</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-cw country-flag"></span
+              ><span class="country-name">Hollannin Antillit</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- ETELÄ-AMERIKKA -->
+        <section class="continent-section">
+          <h2 class="continent-title">
+            Etelä-Amerikka <span class="continent-badge">2</span>
+          </h2>
+          <div class="d-flex flex-wrap justify-content-center">
+            <div class="country-pill">
+              <span class="fi fi-ve country-flag"></span
+              ><span class="country-name">Venezuela</span>
+            </div>
+            <div class="country-pill">
+              <span class="fi fi-br country-flag"></span
+              ><span class="country-name">Brasilia</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
 </html>

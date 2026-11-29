@@ -14,6 +14,16 @@ body {
   gap: 0.5rem 1rem;
 }
 
+.country-layout {
+  grid-template-areas:
+    ". heading"
+    "navigation image";
+}
+
+.country-layout .map-heading {
+  text-align: center;
+}
+
 .map-heading {
   grid-area: heading;
 }
@@ -51,6 +61,123 @@ body {
   display: block;
 }
 
+.country-content {
+  grid-area: image;
+  max-width: 630px;
+  margin: 0 auto;
+  padding: 1rem;
+  color: #1e293b;
+  background-color: lightblue;
+  border-radius: 1rem;
+}
+
+.country-page-title {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.country-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background-color: #fff;
+  text-align: left;
+}
+
+.country-card-flag {
+  width: 7rem;
+  height: auto;
+  flex: 0 0 7rem;
+  border: 1px solid #d7dfda;
+  border-radius: 0.25rem;
+}
+
+.country-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.2rem;
+}
+
+.country-card .residence-period {
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.country-card .country-comparison {
+  margin-bottom: 0.6rem;
+  padding: 0.5rem;
+  border-left: 3px solid #468851;
+  background-color: #edf5ef;
+}
+
+.country-card p {
+  margin: 0 0 0.5rem;
+}
+
+.country-card a {
+  font-weight: 600;
+}
+
+.country-source {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.country-heading h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.country-heading p {
+  margin: 0.15rem 0 0.65rem;
+  font-size: 0.85rem;
+}
+
+.continent-section {
+  margin: 0 0 0.55rem;
+}
+
+.continent-title {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.continent-badge {
+  display: inline-block;
+  margin-left: 0.25rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: #dce8df;
+  font-size: 0.75rem;
+}
+
+.country-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0.12rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #d7dfda;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 0.78rem;
+  line-height: 1.2;
+}
+
+.country-flag {
+  font-size: 0.95rem;
+  border-radius: 2px;
+}
+
+.country-name {
+  font-weight: 600;
+}
+
 @media (max-width: 850px) {
   .map-layout {
     grid-template-columns: minmax(0, 630px);
@@ -74,5 +201,11 @@ body {
 
   .map-link {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .country-card {
+    flex-direction: column;
   }
 }

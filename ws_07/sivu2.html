@@ -1,11 +1,97 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maat joissa olen asunut</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="text-center">
+    <div class="map-layout country-layout">
+      <header class="map-heading">
+        <h1>Websivuston rakentaminen</h1>
+        <p>Versio 0.3 29.11.2026</p>
+      </header>
+      <nav
+        class="navbar navbar-dark bg-success rounded-4 map-navbar"
+        aria-label="Päävalikko"
+      >
+        <a class="btn btn-light" href="index.html">Koti</a>
+        <a class="btn btn-light" href="sivu1.html"
+          >Maat joissa olen matkustanut</a
+        >
+        <a class="btn btn-light" href="sivu2.html">Maat joissa olen asunut</a>
+        <a class="btn btn-light" href="sivu3.html"
+          >Maat joihin haluaisin matkustaa joskus</a
+        >
+        <a class="btn btn-light" href="sivu4.html">Tietoa minusta</a>
+      </nav>
+      <main class="country-content">
+        <h2 class="country-page-title">Vietnam ja Mosambik</h2>
+        <article class="country-card">
+          <img
+            class="country-card-flag"
+            src="https://upload.wikimedia.org/wikipedia/commons/2/21/Flag_of_Vietnam.svg"
+            alt="Vietnamin lippu"
+          />
+          <div>
+            <h3>Vietnam</h3>
+            <p class="residence-period">Asumisvuodet: 1994–1995</p>
+            <p>
+              Vietnam eli Vietnamin sosialistinen tasavalta sijaitsee
+              Kaakkois-Aasiassa. Sen naapurimaita ovat Kiina, Laos ja Kambodža.
+              Maa on noin 330 000 neliökilometrin kokoinen, ja siellä asuu yli
+              101 miljoonaa ihmistä.
+            </p>
+            <p class="country-comparison">
+              <strong>Vertailu Suomeen:</strong> pinta-ala on lähes sama,
+              mutta Vietnamissa asuu noin 18 kertaa enemmän ihmisiä.
+            </p>
+            <a href="https://fi.wikipedia.org/wiki/Vietnam" target="_blank" rel="noopener noreferrer">
+              Lue lisää Wikipediasta
+            </a>
+          </div>
+        </article>
+        <article class="country-card">
+          <img
+            class="country-card-flag"
+            src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Flag_of_Mozambique.svg"
+            alt="Mosambikin lippu"
+          />
+          <div>
+            <h3>Mosambik</h3>
+            <p class="residence-period">Asumisvuodet: 1989–1991</p>
+            <p>
+              Mosambik sijaitsee eteläisessä Afrikassa Intian valtameren
+              rannalla. Sen pääkaupunki on Maputo ja virallinen kieli
+              portugali. Mosambikissa asui vuonna 2025 noin 34 miljoonaa
+              ihmistä.
+            </p>
+            <p class="country-comparison">
+              <strong>Vertailu Suomeen:</strong> Mosambik on pinta-alaltaan
+              noin 2,4 kertaa suurempi, ja siellä asuu noin kuusi kertaa
+              enemmän ihmisiä.
+            </p>
+            <a href="https://fi.wikipedia.org/wiki/Mosambik" target="_blank" rel="noopener noreferrer">
+              Lue lisää Wikipediasta
+            </a>
+          </div>
+        </article>
+        <p class="country-source">
+          Vertailu perustuu pyöristettyihin väkiluku- ja pinta-alatietoihin.
+          Lähteet:
+          <a href="https://fi.wikipedia.org/wiki/Suomi" target="_blank" rel="noopener noreferrer">Suomi</a>,
+          <a href="https://fi.wikipedia.org/wiki/Vietnam" target="_blank" rel="noopener noreferrer">Vietnam</a> ja
+          <a href="https://fi.wikipedia.org/wiki/Mosambik" target="_blank" rel="noopener noreferrer">Mosambik</a>
+          Wikipediassa.
+        </p>
+      </main>
+    </div>
+  </body>
 </html>
