@@ -61,6 +61,19 @@ body {
   display: block;
 }
 
+.travel-carousel {
+  grid-area: image;
+  width: 100%;
+  max-width: 630px;
+  margin: 0 auto;
+}
+
+.travel-carousel .carousel-item img {
+  max-width: 100%;
+  max-height: 70vh;
+  width: auto;
+}
+
 .country-content {
   grid-area: image;
   max-width: 630px;
