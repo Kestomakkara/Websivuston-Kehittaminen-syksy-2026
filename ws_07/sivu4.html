@@ -15,8 +15,8 @@
   <body class="text-center">
     <div class="map-layout">
       <header class="map-heading">
-        <h1>Websivuston rakentaminen</h1>
-        <p>Versio 0.5 30.11.2026</p>
+        <h1>Websivuston rakentaminen lopputyö</h1>
+        <p>Versio 1.0 30.11.2026</p>
       </header>
       <nav
         class="navbar navbar-dark bg-success rounded-4 map-navbar"
@@ -33,6 +33,11 @@
         <a class="btn btn-light" href="sivu4.html">Minun ottamia reissukuvia</a>
       </nav>
       <!-- Tässä on kuvakaruselli jonka pohja on otettu Bootstrapista.-->
+       <!-- D-block tekee kuvasta lohkotason elementin.--> 
+       <!-- Mx-auto asettaa kuvan vasemman ja oikean marginaalin automaattiseksi, jolloin kuva keskitetään. -->
+       <!-- Loading-lazy kertoo selaimelle että kuvan lataamista voi lykätä, kunnes kuva on lähellä näkyvää aluetta. Karusellin ensimmäin kuva ladataan heti.-->
+        <!-- data-bs-target="#travelCarousel" kertoo, mihin karuselliin painike vaikuttaa. # viittaa elementtiin, jonka id on travelCarousel. -->
+         <!--data-bs-slide-to="0" kertoo, mihin kuvaan siirrytään. Numerointi alkaa nollasta: 0 on ensimmäinen kuva, 1 toinen ja niin edelleen.-->
       <div
         id="travelCarousel"
         class="carousel slide travel-carousel"
@@ -176,6 +181,5 @@
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"
     ></script>
-    <script src="wikipedia-links.js"></script>
   </body>
 </html>
