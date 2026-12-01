@@ -1,13 +1,13 @@
-# Web-sivun kehittaminen - syksy 2026
+# Web-sivun kehittäminen - syksy 2026
 
-Tama repositorio sisaltaa Web-sivun kehittaminen -opintojakson
-tyopajatyoiden verkkosivut.
+Tämä repositorio sisältää Web-sivun kehittäminen -opintojakson
+tyopajatyöiden verkkosivut.
 
 ## Projektit
 
 | Kansio | Sisalto |
 | --- | --- |
-| `ws_01` | Ensimmainen HTML-harjoitus |
+| `ws_01` | Ensimmäinen HTML-harjoitus |
 | `ws_02` | HTML ja perusmuotoilu |
 | `ws_03` | HTML ja CSS-harjoitus |
 | `ws_04` | Sivuston muotoilun jatkokehitys |
@@ -24,13 +24,13 @@ tyopajatyoiden verkkosivut.
 
 ## Tyopaja 7
 
-Tyopajan seitseman sivustolla on:
+Tyopajan seitsemän sivustolla on:
 
 - etusivu
 - maiden luetteloita maanosittain
 - maista ja asumisajankohdista kertovat tiedot
 - reissukuvien karuselli
-- navigointi sivujen valilla
+- navigointi sivujen välillä
 
 ## Projektin avaaminen
 
@@ -38,7 +38,7 @@ Tyopajan seitseman sivustolla on:
 2. Avaa halutun harjoituksen kansio.
 3. Avaa kansion `index.html` selaimessa.
 
-Esimerkiksi tyopaja seitseman:
+Esimerkiksi tyopaja seitsemän:
 
 ```text
 ws_07/index.html
